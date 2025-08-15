@@ -1,0 +1,10 @@
+package createContact;
+
+public class ContactInfo {
+
+	public static void main(String[] args) {
+		System.out.println("contact info cretaed");
+
+	}
+
+}
